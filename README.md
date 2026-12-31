@@ -1,5 +1,7 @@
 # KeyWake
 
+[Open KeyWake](https://loaff123.github.io/keywake/) · [简体中文](#简体中文)
+
 A marker can follow the right line and still arrive too early. KeyWake removes position keys from linear XY animation while keeping event frames and limiting how far playback drifts at the same instant.
 
 ## Try a real track
