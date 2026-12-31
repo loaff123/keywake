@@ -1,0 +1,20 @@
+✔ historical dates, protected events and projected positions (3.005601ms)
+✔ storm default, independent target and lock requirements (5.79425ms)
+✔ all storm alternatives are distinct and correctly counted (20.185242ms)
+✔ a straight line can contain a pause (0.341527ms)
+✔ exact count can be worse than a smaller plan (0.454395ms)
+✔ translating and reversing time preserves cost and participation (0.818765ms)
+✔ maximal numerator and tiny positive cost (0.357982ms)
+✔ full locks and two-key jobs (0.272043ms)
+✔ invalid project and plan inputs fail explicitly (0.90237ms)
+✔ integer CSV round trip and malformed rows (2.122931ms)
+✔ animation has relative offsets with nonzero start (0.419383ms)
+✔ stdin matches library and rejects malformed files without partial stdout (317.969854ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 443.539339
