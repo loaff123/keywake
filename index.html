@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KeyWake · Position keys</title>
+    <link href="./style.css" rel="stylesheet" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <div class="logo">
+          <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+            <path d="M4 23L17 9L30 20" fill="none" stroke="#5844c5" stroke-width="3" />
+            <path fill="#5844c5" d="M0 23l4-4 4 4-4 4zM10 9l7-7 7 7-7 7zM26 20l4-4 4 4-4 4z" /></svg
+          >KeyWake
+        </div>
+        <span id="local"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="row hero">
+        <div>
+          <small id="category"></small>
+          <h1 id="title"></h1>
+        </div>
+        <div class="actions">
+          <button id="open"></button
+          ><input type="file" id="file" hidden accept=".json,.csv" /><button id="save"></button
+          ><button class="primary" id="waapi"></button>
+        </div>
+      </div>
+      <div class="row nav">
+        <div class="actions">
+          <button id="storm"></button><button id="hold"></button><button id="edit"></button>
+        </div>
+        <p id="source"></p>
+      </div>
+      <p id="alert" role="alert"></p>
+      <section id="editor" hidden>
+        <h2 id="editTitle"></h2>
+        <p id="help"></p>
+        <label for="data" id="dataLabel"></label
+        ><textarea id="data" rows="12" maxlength="65536" spellcheck="false"></textarea>
+        <div class="actions">
+          <button id="apply" class="primary"></button><button id="cancel"></button
+          ><span role="alert" id="invalid"></span>
+        </div>
+      </section>
+      <div id="workspace">
+        <div class="layout">
+          <section class="stage">
+            <div class="row">
+              <h2 id="pathTitle"></h2>
+              <strong id="frameText"></strong>
+            </div>
+            <div class="actions legend">
+              <span id="orig"></span><span id="reduced"></span><span id="pins"></span>
+            </div>
+            <svg id="map" viewBox="0 0 640 380" role="img"></svg>
+            <div class="row transport">
+              <button id="play"></button><label for="cursor" id="timeLabel"></label
+              ><input type="range" id="cursor" step="1" /><button id="peak"></button>
+            </div>
+            <div class="row caption"><span id="xy"></span><span id="distance"></span></div>
+          </section>
+          <section class="panel">
+            <h2 id="planTitle"></h2>
+            <div id="metrics" aria-live="polite"></div>
+            <div class="row">
+              <label for="budget" id="capLabel"></label><strong id="readout"></strong>
+            </div>
+            <input id="budget" type="range" step="1" />
+            <div class="row">
+              <label for="limit" id="limitLabel"></label
+              ><input type="number" id="limit" step="1" min="0" max="30000" required />
+            </div>
+            <div id="advice"><span id="minimum"></span><button id="fit"></button></div>
+            <div class="row choices">
+              <strong id="plans"></strong>
+              <div class="actions"><button id="prev"></button><button id="next"></button></div>
+            </div>
+            <p id="forced"></p>
+            <button id="csv" class="primary"></button>
+          </section>
+        </div>
+        <section>
+          <div class="row">
+            <h2 id="profileTitle"></h2>
+            <span id="summary"></span>
+          </div>
+          <svg id="profile" viewBox="0 0 1024 95" preserveAspectRatio="none" role="img"></svg>
+          <div class="row caps"><span id="start"></span><span id="end"></span></div>
+          <p id="profileHint"></p>
+          <div class="row pinrow"><strong id="pointInfo"></strong><button id="pin"></button></div>
+          <div id="samples"></div>
+        </section>
+        <section>
+          <div class="row">
+            <h2 id="costTitle"></h2>
+            <button id="costCsv"></button>
+          </div>
+          <p id="costHint"></p>
+          <div id="costs"></div>
+        </section>
+        <section>
+          <h2 id="methodTitle"></h2>
+          <p id="method"></p>
+          <p id="scope"></p>
+          <p id="provenance"></p>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">KeyWake · <a href="./LICENSE" download>MIT</a></footer>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
